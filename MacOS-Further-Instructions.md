@@ -39,3 +39,9 @@ mv /tmp/Snippets/* ~/.local/share/nvim/site/Ultisnips/
 ### Misc
 - Fonts: [SourceCodePro](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/SourceCodePro)
 - To launch zsh cleanly, `touch ~/.hushlogin`
+- Git config options:
+```
+git config --global rerere.enabled true
+git config --global rebase.autosquash true
+git config --global push.autoSetupRemote true
+```
