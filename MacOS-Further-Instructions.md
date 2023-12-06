@@ -23,6 +23,8 @@ git clone https://github.com/z-shell/F-Sy-H ~/.local/share/zsh/plugins
 python3 -m pip install --user --upgrade pynvim
 git clone --depth 1 https://github.com/wbthomason/packer.nvim \
  ~/.local/share/nvim/site/pack/packer/start/packer.nvim
+nvim --headless -c 'PackerInstall' -c 'quitall'
+
 
 # Fzf -- extra
 $(brew --prefix)/opt/fzf/install
